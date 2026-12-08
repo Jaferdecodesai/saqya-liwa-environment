@@ -49,7 +49,7 @@ All sample readings are synthetic and labelled `SAMPLE DATA` in the banner, the 
 ## 4. Architecture
 
 ```
-index.html ── css/tokens.css (AqionLabs Design Kit v2, sky-signal palette) + css/app.css
+index.html ── css/app.css  (stylesheet written for this hackathon)
    │
    ├─ js/rules.js   pure functions, no DOM, no network: evaluate(farm, readings) -> findings with source ids
    ├─ js/i18n.js    English + Arabic strings, same keys, tested for parity
@@ -61,7 +61,7 @@ tests/              node --test (rules, CSV, i18n)
 
 - Static site, no build step, no framework, no backend. Hosted on GitHub Pages from `main`.
 - State is stored in the browser (`localStorage`) on the farmer's device. No account, no cookies, no analytics, no network calls and no API keys.
-- Fonts (Unbounded, Readex Pro, Space Mono) load from Google Fonts. A production build would self-host them.
+- Fonts (Plus Jakarta Sans, IBM Plex Mono, Noto Sans Arabic) load from Google Fonts and are listed under third-party assets below. A production build would self-host them.
 - Every finding carries source ids, so the guidance and its citation cannot drift apart.
 
 Run it locally:
@@ -101,9 +101,23 @@ Pass = 2 real people (farm owner, farm manager, adviser or agronomy student, nam
 - Built during the hackathon build phase (repository created 7 Dec 2026). Commit history is intact.
 - Open source (MIT), as the Tatweer terms require.
 - English submission copy; Arabic is an additional interface language.
-- Third-party code: none bundled. The visual tokens come from the author's own AqionLabs Design Kit and are disclosed here.
+- **All code in this repository was written during the Tatweer Hackathon, apart from the open-source dependencies listed** in section 9. There are no bundled third-party code libraries.
 - No secrets, keys or personal data in the repository. Scanned with gitleaks before publishing.
 
 ## 8. Author
 
 Mohammed Jafer, AqionLabs, Dubai. Solo entrant.
+
+## 9. Third-party open-source dependencies and assets
+
+**Code:** none. Saqya has no bundled libraries, frameworks or vendored files. Tests use only the Node.js built-in test runner.
+
+**Third-party assets (web fonts, loaded from Google Fonts, not stored in this repository):**
+
+| Font | Used for | Licence | Source |
+|---|---|---|---|
+| Plus Jakarta Sans | Interface text and headings | SIL Open Font License 1.1 | https://github.com/google/fonts/tree/main/ofl/Plus+Jakarta+Sans |
+| IBM Plex Mono | Numbers and units | SIL Open Font License 1.1 | https://github.com/google/fonts/tree/main/ofl/IBM+Plex+Mono |
+| Noto Sans Arabic | Arabic text | SIL Open Font License 1.1 | https://github.com/google/fonts/tree/main/ofl/Noto+Sans+Arabic |
+
+**Pre-existing code remaining:** none. The stylesheet, markup, JavaScript, sample data and tests were written for this hackathon. The earlier stylesheet files that came from a pre-existing design system were deleted on 8 Dec 2026, and `css/app.css` was written from scratch to replace them.

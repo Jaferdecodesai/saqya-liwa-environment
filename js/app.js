@@ -87,7 +87,7 @@
     act: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v5M12 18v.1" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>',
     info: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v6M12 7.5v.1" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>'
   };
-  const MARK = '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6c9 12 16 20 16 30a16 16 0 0 1-32 0c0-10 7-18 16-30z" fill="var(--c-accent)"/><path d="M25 38l7-9.5 7 9.5-7 9.5z" fill="var(--c-base)"/></svg>';
+  const MARK = '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6c9 12 16 20 16 30a16 16 0 0 1-32 0c0-10 7-18 16-30z" fill="#8FD3AE"/><path d="M25 38l7-9.5 7 9.5-7 9.5z" fill="#173B2C"/></svg>';
 
   function header() {
     const tab = currentTab();
